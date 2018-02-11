@@ -13,4 +13,10 @@ With the Angular Service Worker and the Angular CLI built-in PWA support, it's n
 1. The service worker life cycle
 ![](https://developers.google.com/web/fundamentals/primers/service-workers/images/sw-lifecycle.png)
 
-2. 
+2. The Angular service worker's behavior follows that design goal:
+
+* Caching an application is like installing a native application. The application is cached as one unit, and all files update together.
+* A running application continues to run with the same version of all files. It does not suddenly start receiving cached files from a newer version, which are likely incompatible.
+* When users refresh the application, they see the latest fully cached version. New tabs load the latest cached code.
+* Updates happen in the background, relatively quickly after changes are published. The previous version of the application is served until an update is installed and ready.
+* The service worker conserves bandwidth when possible. Resources are only downloaded if they've changed.
